@@ -1,0 +1,501 @@
+Order ID,Order Date,Ship Mode,Customer Name,Segment,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+e3e70682-c209-4cac-a29f-6fbed82c07cd,6/26/2024,First Class,Vincent Tucker,Corporate,South,Technology,Machines,434.69,5,0.3,75.32
+4da5e709-d471-4d60-88a7-0639eb1167b3,8/9/2024,Standard Class,Steven Robinson,Consumer,East,Furniture,Tables,637.45,5,0.1,58.55
+c17c6279-23c6-412f-8826-867323a7711a,10/17/2023,Standard Class,Danielle Browning,Corporate,East,Office Supplies,Binders,386.1,6,0.1,288.31
+9a164106-cf6a-459e-b486-2b21fb97d435,7/5/2025,Standard Class,Brett Jones,Consumer,East,Technology,Machines,138.61,7,0,164.16
+78de5857-5487-4e1e-af19-922ad9b8a714,10/12/2024,Standard Class,Jeffrey Carr,Home Office,East,Technology,Accessories,231.51,10,0.1,33.52
+8d723104-f773-43c1-b458-a748e9bb17bc,8/9/2024,First Class,Joseph Brown,Consumer,Central,Furniture,Furnishings,881.33,8,0,55.51
+03983ca8-ea7e-4d49-8c77-8ea6eb2083e6,10/16/2023,Standard Class,Jennifer Summers,Home Office,West,Technology,Phones,965.65,10,0.2,105.75
+9ca5499d-004a-4545-a011-6be5ab0c1681,8/22/2024,Standard Class,Felicia Cross,Home Office,West,Office Supplies,Storage,325.81,4,0.1,-38.46
+30e9c5cc-101f-4ccc-9ed7-33e8b421eaeb,7/17/2025,Same Day,Cynthia Ponce,Consumer,East,Office Supplies,Labels,694.79,3,0.1,273.18
+1759edc3-72ae-4244-8b01-63c1cd9d2b7d,10/6/2023,Standard Class,Sheri Bolton DDS,Home Office,West,Furniture,Furnishings,857.01,10,0.3,152.89
+b4e1357d-4a84-4b03-8d1f-d9b74d2b9deb,11/9/2023,Standard Class,Robin Fernandez,Consumer,Central,Technology,Machines,632.14,8,0.2,245.78
+8c1745a7-9a6a-4f92-8ca7-4147f6be1f72,11/3/2024,Standard Class,Brandon Yates,Consumer,West,Furniture,Chairs,403.46,3,0.2,99.15
+4a5308cc-3dfa-4c08-935d-dd725129fb7c,12/25/2023,Second Class,Cody Salazar,Home Office,West,Furniture,Chairs,92.97,10,0,-40.66
+11af923d-79fd-4f7c-8293-0b33a81ad477,10/13/2023,First Class,Bianca Hernandez,Corporate,East,Office Supplies,Paper,401.63,2,0,161.93
+e5eeac76-148b-4758-97ab-792809e469e6,1/29/2025,First Class,Kimberly Myers,Corporate,West,Furniture,Tables,740.8,1,0,140.48
+85940927-468f-453d-864a-7a50b48d73f1,4/26/2025,Standard Class,Daniel Shelton,Consumer,West,Office Supplies,Binders,118.37,5,0.2,102.62
+9466e472-6b5f-4241-b323-ca74d3447490,3/5/2024,First Class,Matthew Davies,Home Office,East,Furniture,Furnishings,714.36,7,0.1,41.05
+5b7c709a-cb17-4a5a-bb82-860deabca8d0,10/7/2023,Second Class,Brian Matthews,Home Office,West,Office Supplies,Storage,968.22,1,0.1,245.9
+3e37952d-30bc-4b0e-9857-010255d44936,8/17/2023,First Class,Autumn Robinson,Home Office,South,Technology,Copiers,682.33,1,0.3,188.45
+6d16ee18-5521-46dd-aba4-b180cb69ca38,4/29/2025,Standard Class,Richard Wyatt,Corporate,Central,Office Supplies,Labels,195.74,1,0.3,209.55
+92e8e269-d12e-4bc4-8b94-75b138018b47,12/9/2024,Standard Class,Kimberly Becker,Consumer,West,Technology,Phones,774.06,8,0.2,163.55
+3042e325-a28f-4ab0-9fdb-8b3206d599e8,11/17/2024,Second Class,Barbara Davis,Home Office,Central,Office Supplies,Labels,418.62,7,0,-49.47
+0950fd13-1db5-4334-bb03-23a1d576d415,11/17/2024,Second Class,Tyler Lopez,Consumer,West,Furniture,Bookcases,655.53,7,0.3,-38.96
+ba26d851-35e8-479a-baaf-0e891fb797fa,4/17/2025,First Class,Michael Stephens,Consumer,South,Office Supplies,Storage,110.69,3,0.3,134.65
+428a1c22-d5fd-476a-99fb-eb1d9edfa3da,9/28/2023,First Class,Matthew Bell,Corporate,Central,Technology,Phones,346.46,8,0,233.17
+7795e986-80ee-426e-8fa0-7a3f2e295065,9/4/2023,First Class,Melissa Myers,Home Office,West,Technology,Accessories,987.48,7,0.3,60.66
+bb4a06cb-e786-4b37-9bca-47be429817c5,8/4/2024,First Class,Tamara Jackson,Home Office,East,Furniture,Chairs,230.94,10,0.1,255.78
+c470f0e7-f76f-4fb8-b412-fc12ac322c12,9/19/2023,First Class,Brooke Martin,Corporate,South,Technology,Accessories,646.26,1,0.2,269.86
+98c75205-1e01-4934-802d-0baf878b9f6b,7/20/2025,Second Class,Christopher Ruiz,Home Office,Central,Furniture,Bookcases,159.35,3,0.2,247.93
+dff3334b-91b1-4f5d-a66c-d36e68ef8f5f,9/3/2024,Second Class,Mariah Price,Home Office,Central,Furniture,Chairs,580.44,6,0,246.23
+8f837ef7-2746-4f22-803d-1f83a859890c,1/22/2025,Same Day,Patrick Rogers,Home Office,South,Office Supplies,Storage,403.83,9,0.1,22.75
+2284b7a4-47e7-4593-8b58-85ca0bb2c3f0,2/7/2024,First Class,Karen Bishop,Consumer,West,Office Supplies,Labels,307.8,6,0.2,201.47
+f2686baa-971c-402d-9bf4-9c04ac642b4c,6/27/2025,First Class,Lisa Baldwin,Corporate,West,Technology,Phones,191.95,10,0.2,76.32
+d432f8db-6a17-4c1c-bf9c-c545635518f7,12/22/2024,Standard Class,Kristopher Hale,Consumer,South,Office Supplies,Paper,744,1,0.2,12.86
+a32c9b6f-391c-4046-bd4a-5d5128fafd04,7/18/2024,Standard Class,Shawn Carroll,Corporate,Central,Office Supplies,Binders,334.26,2,0,146.29
+df26f517-66fa-4989-8813-5d586a1689ad,1/31/2025,Standard Class,Patricia Fletcher,Corporate,East,Technology,Machines,505.13,8,0.3,-36.76
+425cb200-105a-4a6b-b202-99e32a69acc7,1/30/2025,Second Class,Joseph Freeman,Home Office,South,Technology,Accessories,815.81,2,0,232.72
+0004884c-c167-433f-9a9e-43108fb83bab,6/21/2025,First Class,Gabriel Monroe,Corporate,East,Furniture,Tables,143.17,9,0.2,106.99
+e00111e5-d29d-45df-8f1d-a1100cc36d8c,4/27/2025,Same Day,Joshua Mccarty,Consumer,Central,Technology,Accessories,259.13,5,0.1,100.93
+b9bdee2d-d663-449d-955e-18b1fa83ada4,11/14/2023,First Class,Mrs. Meghan Stewart,Home Office,East,Technology,Phones,907.86,8,0.1,-8.38
+c1378be5-b7a2-4e0a-83a8-987936a98d74,8/6/2023,Second Class,Miss Lisa Lee,Home Office,East,Technology,Copiers,997.19,4,0.1,-13.38
+dfa7c6ed-32d1-481b-a636-425c9bbd750d,3/26/2024,Standard Class,William Garcia,Home Office,West,Technology,Machines,149.51,10,0.3,1.94
+a0acf4c9-658d-417e-ac3a-a314da9bb017,10/7/2023,Same Day,Thomas Marsh,Home Office,Central,Technology,Machines,841.86,8,0.1,139.98
+2227d96d-41a9-4f90-9c82-15271da3b7e2,12/24/2024,Standard Class,Marilyn Reed,Home Office,Central,Furniture,Chairs,827.21,1,0.1,256.07
+d9ead926-4745-4d9e-a789-6389df3277fd,8/19/2023,Same Day,Daniel Green,Home Office,Central,Office Supplies,Paper,732.23,8,0,229.98
+f03d866a-5dec-406a-b24d-fdd850910bdc,10/18/2024,First Class,Amanda Curry,Consumer,West,Office Supplies,Binders,88.6,1,0.3,65.71
+7e969cf3-a7c5-4b87-9b8b-71a1b38a05fb,2/8/2025,Same Day,Judy Graham,Corporate,South,Furniture,Tables,906.04,9,0,150.86
+35354579-2da4-4da1-89b5-b368df14c612,5/22/2024,Same Day,Alexa Hernandez,Consumer,Central,Office Supplies,Binders,558.65,10,0.3,238.99
+5e00ea6d-ca24-4e4d-9667-2017555a4085,2/13/2025,Second Class,Richard Johnson,Consumer,East,Technology,Machines,753.71,5,0.2,66.44
+fb5eb866-2640-411e-a9f2-c3c74505f4f6,10/31/2024,Standard Class,James Kelley,Corporate,South,Technology,Copiers,819.54,1,0.1,174.34
+bb0378eb-7a62-422e-9d69-d9fc4b1cb8bd,2/7/2024,Standard Class,Elizabeth Vincent,Home Office,Central,Furniture,Tables,102.75,1,0.3,96.25
+673617d9-4d7b-4307-9224-11e6ba8982dd,5/14/2025,Second Class,Jason Garcia,Corporate,South,Technology,Phones,83.42,8,0.3,110.61
+564ae909-7958-4e69-bb2e-1b82e89dc815,5/19/2025,Second Class,Robin Martinez,Consumer,East,Furniture,Furnishings,618.39,3,0.2,-13.15
+6d316b4a-7f6b-4793-b318-ad4c1db2b452,9/3/2023,Second Class,Nicholas Kline,Corporate,South,Office Supplies,Labels,155.45,1,0.3,165.02
+90823eda-a072-4aa0-aaa3-6cf7eb70ba65,5/22/2024,Standard Class,Wendy Miller,Consumer,South,Technology,Phones,809.37,2,0.1,-36.64
+bff773ce-32b2-4492-95ac-e7a1ceca2ee3,1/23/2024,Standard Class,Adam Long,Consumer,South,Technology,Machines,388.73,2,0,265.67
+eb8f2056-72d3-4c5d-8a31-b24384dd6da6,8/18/2024,Standard Class,Michelle Robinson,Consumer,West,Furniture,Furnishings,268.17,9,0.3,127.49
+fd0ba70e-385a-4463-9e4a-f862156af458,2/23/2024,Same Day,Carol Lee,Home Office,South,Furniture,Tables,926.74,2,0.3,-27.98
+dd138266-d26d-4396-9058-fe8c1d7173e5,5/28/2025,First Class,Stephanie Hayes,Corporate,South,Technology,Accessories,702.1,1,0.3,271.75
+7f411fed-1e70-4799-b3a1-d1c2ad4ab155,6/9/2024,First Class,Martin Shea,Corporate,East,Technology,Copiers,165.31,1,0.2,71.76
+25777cf0-9f98-4188-b744-da64cc249558,10/25/2023,Standard Class,James Payne,Consumer,West,Furniture,Tables,247.58,4,0,211.79
+98a33736-fd1a-47ce-9ad0-a6f226bdd974,8/17/2024,First Class,Jared Frazier,Home Office,West,Technology,Copiers,866.22,3,0.3,-10.66
+ade7cef3-7ed2-4c2f-856f-3d95e0ae1a1b,7/17/2025,Second Class,Sandra Bolton,Consumer,West,Technology,Copiers,394.13,8,0.2,53.72
+33b5b3ce-dfec-4623-ab89-9605a2939b3b,9/29/2024,Second Class,Colleen Peterson,Home Office,East,Office Supplies,Labels,147.45,10,0.2,4.74
+51797350-e625-4403-bf3d-f0bbf66ac168,5/1/2025,Second Class,Joseph Baxter,Corporate,West,Furniture,Tables,274.82,3,0.2,80.36
+d7a3283c-27e9-49e2-88bf-23fb9a431f7a,5/25/2024,Second Class,Michelle Roman,Home Office,East,Office Supplies,Binders,424.11,2,0.1,97.08
+843b2a7d-15ab-4c21-8cc9-3ff710fce97d,6/9/2025,Second Class,Andrea Anderson,Home Office,South,Office Supplies,Storage,333.13,6,0,36.82
+d80d6a1c-c247-4fd6-83e9-ba024cea2df0,7/18/2024,First Class,Christopher Hernandez,Corporate,South,Office Supplies,Labels,58.01,6,0.3,21.4
+5f0ef320-f7f6-4e7f-b5f2-bc20a7f5195c,8/31/2024,First Class,Joseph Johnson,Consumer,East,Technology,Machines,313.12,9,0.1,228.48
+ce1bb02a-cb4d-48d6-adb6-da351734a26c,9/10/2024,Second Class,Wanda Burgess,Corporate,South,Technology,Machines,216,8,0.2,277.99
+4a276dda-34c3-494a-812e-a9b8e7e13ed8,9/23/2024,Same Day,Jennifer Kaufman,Home Office,East,Furniture,Bookcases,509.12,4,0.2,-49.35
+63794035-f8e4-4086-8a81-9c6fd872298c,11/18/2024,Same Day,Sarah Yates,Consumer,West,Office Supplies,Storage,333.63,5,0.1,98.47
+bda17da2-000f-463d-a2a0-1335a83023ab,12/24/2023,Same Day,Kelly Cook,Consumer,South,Technology,Phones,316.08,1,0,44.53
+f164f9d8-4312-4ce2-9c21-51e17e56ac3d,5/6/2025,First Class,Jason Patrick,Corporate,South,Office Supplies,Binders,549.8,10,0.3,105.6
+ef7e85ec-a417-456f-a9ee-7f3d0ff030b8,11/11/2023,Standard Class,Nicholas Cook,Corporate,West,Office Supplies,Labels,615.64,1,0,227.28
+6af944e0-7b38-485b-8932-f5b6f11ddff7,11/22/2023,First Class,Scott Love DDS,Home Office,West,Technology,Copiers,896.16,3,0,95.19
+5a4f4145-fc98-4279-8f6f-111c26c06e67,6/19/2024,Second Class,John Ellis,Home Office,West,Technology,Copiers,554.81,7,0.3,209.5
+26c00984-c734-4b05-b88c-31f619faa06e,8/20/2023,Same Day,Luis Soto,Corporate,West,Technology,Copiers,199.22,2,0.3,90.43
+a6245b59-8c94-4f98-b338-6c3e1af4787f,4/30/2024,Standard Class,Richard Waters,Corporate,South,Technology,Accessories,755.23,4,0.3,121.1
+9c30ceaa-0f66-432d-a19b-58371c6a4b5e,1/30/2025,Same Day,Mark Morgan,Home Office,East,Office Supplies,Labels,471.78,3,0.3,-31.66
+b6af98b2-aeba-42d0-b830-32491fd3af07,11/30/2024,First Class,Samuel Mullen,Corporate,South,Office Supplies,Paper,421.42,1,0,190.41
+eab9221b-4b36-4545-8ca1-a034633cbf79,3/6/2025,First Class,Melanie Patrick,Corporate,East,Furniture,Furnishings,160.34,1,0.2,255.6
+feef71cb-c915-4113-9c45-488d84dda9b9,12/29/2023,Second Class,James Watson,Consumer,Central,Office Supplies,Labels,231.64,7,0.3,200.72
+ca20854d-5b47-4c43-b499-b28c30c32323,12/7/2024,Standard Class,Andrew Villa,Corporate,South,Technology,Accessories,190.62,3,0.2,-4.77
+06d2ed7c-e6ac-4d8a-8160-ff927c7550f2,9/11/2024,Standard Class,Laura Robinson,Corporate,South,Furniture,Furnishings,816.5,7,0.1,228.45
+e27ac8e9-d1c3-41bc-86be-643217ee0eb0,6/25/2025,First Class,Kathryn Mills,Corporate,East,Technology,Accessories,272.33,2,0.1,77.26
+1d0ab994-f20b-475d-8e28-e67481d1bf06,11/26/2023,Second Class,Keith Livingston,Home Office,Central,Office Supplies,Paper,631.88,9,0.2,220
+101bb5fa-6a67-4623-9ad1-daaaef8d9ff0,10/21/2023,Same Day,Christopher Blevins,Consumer,South,Technology,Machines,601.91,8,0.2,196.44
+afb918c8-6e5b-4c20-b25c-2675ca9571e4,6/23/2024,Standard Class,Thomas Rivers,Consumer,East,Furniture,Bookcases,99.93,6,0,51.43
+5a3da367-141b-4a1b-80a9-78bfb8f8903b,9/28/2023,First Class,Michael Reed,Corporate,West,Furniture,Tables,972.14,7,0.1,108.8
+f96d4403-d48c-43f3-828d-042b2d8b5b41,1/31/2024,First Class,Andrea Barry,Corporate,Central,Technology,Phones,559.11,6,0.2,-39.91
+a8b56f85-346d-4b7e-80d3-d1af353e0c86,1/9/2025,Standard Class,Stephanie Adkins,Consumer,West,Furniture,Tables,876.45,6,0.1,243.05
+064f768d-b080-4003-9e7f-503c4b1347f6,7/29/2025,Standard Class,Shannon Lopez,Home Office,South,Technology,Copiers,291.91,6,0.1,-34.42
+b51d70d8-582d-4972-ba08-9ca81cc5a8a0,2/21/2024,First Class,Vincent Cox,Corporate,South,Office Supplies,Binders,738.37,1,0.3,292.61
+4bdd5f99-4ae9-4e11-b5fe-0213792ecd75,8/1/2025,First Class,Kristen Murphy,Consumer,East,Technology,Machines,279.09,3,0.3,259.49
+1a42b629-14af-4646-be32-16bd97d01e70,9/22/2024,First Class,Brooke Hurst,Corporate,South,Furniture,Furnishings,87.38,3,0.1,121.5
+390a9016-cdec-45da-a00f-7753f217faac,4/6/2024,Standard Class,Cynthia White,Corporate,South,Furniture,Bookcases,151.92,5,0.1,198.87
+0bd7696f-a9c7-4e7b-ab77-0df15f59aa2c,6/3/2025,Standard Class,Alex Miller,Corporate,West,Technology,Machines,65.73,10,0,10.4
+4ca49aaf-6b94-4e09-a1cc-14b312bdf75f,10/5/2024,Second Class,Timothy Garza,Corporate,East,Technology,Accessories,754.83,9,0.3,250.68
+15a5712c-5ac4-46c7-a310-34dd4c4b91fe,2/13/2024,Standard Class,Jacob Rush,Consumer,Central,Furniture,Furnishings,268.08,9,0.2,27.55
+02284fd9-689b-4a65-a05d-d4d60ecfb95b,6/24/2024,Standard Class,Stephanie Alexander,Home Office,Central,Furniture,Chairs,271.92,8,0.2,153.72
+788c161e-f3cc-4d8a-8b16-78e45f20f406,10/14/2023,Standard Class,Rebecca Hill,Corporate,East,Furniture,Chairs,821.4,7,0.1,291.51
+27649a62-b02d-452c-9b05-0db28ee4fd02,4/14/2025,Second Class,Tanya Lopez,Consumer,South,Office Supplies,Binders,591.02,4,0.1,206.4
+3f7a2748-2cbb-43c2-ae84-f8ea6bf4d047,7/22/2024,Standard Class,Joseph Kelly,Home Office,West,Furniture,Furnishings,647.54,2,0,134.25
+7bb8c2f1-1624-4318-a326-52e8a1ab17c0,3/13/2025,Same Day,Aaron Hale,Corporate,East,Technology,Machines,960.7,9,0.1,181.3
+37fef6b5-01fd-4698-b646-57ca9e65736c,3/23/2024,Standard Class,William Turner,Home Office,East,Technology,Machines,296.2,10,0.3,196.2
+b4cfafa8-6c98-473d-a7fe-1b4b9bf1f1d1,3/10/2025,Same Day,Michael Wolf,Consumer,West,Technology,Copiers,86.37,4,0.2,252.04
+67c21355-c312-4af6-8b32-992a3b7c1f9a,3/9/2024,Standard Class,Alison Nelson,Corporate,West,Office Supplies,Paper,339.66,6,0,206.31
+41aef3f7-0010-4824-8a61-4be3ab2212c9,6/9/2024,First Class,Lauren Foster,Corporate,East,Furniture,Bookcases,73.34,1,0,29.02
+5a9414b8-40aa-4c7a-bf1d-f6871a1ec042,3/12/2024,First Class,Megan Gonzalez,Consumer,Central,Office Supplies,Labels,973.49,7,0.1,262.35
+cad00273-1209-41ea-8913-508715d38ca9,2/24/2024,Same Day,Gerald Moreno,Consumer,Central,Furniture,Furnishings,346.35,6,0.3,83.93
+c31277fd-eb83-4f16-a404-d8083fc18c00,12/10/2023,Same Day,Scott Campbell,Consumer,East,Technology,Copiers,438.49,7,0.1,-48.91
+a08c3a00-85e7-4250-92f0-78b822696227,1/15/2024,First Class,Jennifer Walters,Corporate,West,Furniture,Tables,848.13,3,0.1,281.09
+e76f8a76-c74f-41cd-bdce-29ef674610eb,4/8/2025,First Class,Jeremy Carroll,Corporate,East,Furniture,Tables,639.48,8,0.1,165.23
+b270af55-1f90-48d5-a835-bcdb2347b24f,11/6/2023,Standard Class,Kevin Taylor,Home Office,South,Furniture,Bookcases,75.9,1,0.3,-18.63
+a1d20ebc-5aa3-492a-8c88-b9d8ab12fb53,8/6/2024,Same Day,Claudia Burns,Consumer,Central,Technology,Accessories,204.17,7,0.2,44.44
+a6ed0ac0-7e22-41b7-9178-30328066b49b,9/20/2023,First Class,Charles Simpson,Corporate,Central,Technology,Machines,572.93,1,0.2,276.93
+068a3c38-3739-476a-9f03-2cdce32866d3,5/7/2024,Same Day,Stephen Smith,Home Office,East,Furniture,Furnishings,433.59,8,0,-42.76
+afd86432-1103-4083-ba99-9f9b86de3365,6/8/2025,Standard Class,Travis Middleton,Home Office,Central,Office Supplies,Binders,995.19,4,0.2,85.13
+0a8aa1e4-5c7c-4c62-81a4-f7a165264961,11/3/2023,First Class,Zoe Marks,Home Office,Central,Technology,Accessories,814.56,4,0.2,6.89
+e695f8ba-ba23-48fe-8ae3-02f3b31e9be8,1/28/2024,First Class,Kenneth Lee,Home Office,East,Furniture,Bookcases,586.63,6,0.2,51.92
+5487b5c3-b762-4f49-b5fd-35376f1bdd07,5/29/2024,Same Day,Javier Prince,Corporate,South,Technology,Copiers,988.1,1,0.1,149.01
+eee84bcb-7281-48a9-a5e4-979d6f6ddf79,2/5/2025,Standard Class,Eugene Clark,Consumer,South,Technology,Accessories,914.41,5,0.1,-25.41
+ca1209ad-5963-45b3-b1b2-21e42fd3b9f2,6/2/2024,Second Class,John Blair,Home Office,West,Technology,Copiers,110.12,3,0,279.58
+f0a61c5e-7074-41d4-b239-d04bcbab5b51,1/10/2024,Same Day,Amber Price,Corporate,Central,Office Supplies,Storage,320.71,7,0.2,281.19
+defa7864-15ac-45c3-a217-cf253be95767,12/28/2023,Standard Class,Patrick Byrd,Consumer,South,Office Supplies,Labels,801.94,1,0.1,224.63
+9ccd3e1f-4c2a-4daa-9c5c-11eb3baa17f9,10/11/2023,Standard Class,Kayla Mitchell,Corporate,East,Office Supplies,Storage,583.52,7,0.1,264.94
+6953a115-5a62-4dc4-a209-1f49e0a10d2b,7/25/2024,Second Class,Michael Wade,Home Office,Central,Technology,Accessories,646.42,8,0,205.82
+ee04bdde-8c14-4838-b468-60a2a604e5af,2/25/2025,Standard Class,Lauren Henry,Consumer,South,Furniture,Tables,124.03,8,0.1,210.41
+56525ce0-3725-4d0c-b9c4-5c38b440ffe0,2/27/2024,Second Class,Anthony Bailey,Consumer,South,Technology,Phones,927.38,7,0.3,279.14
+23f1b67e-01d3-4690-a795-ac544a30f7cd,9/23/2023,Standard Class,Melanie Arellano,Home Office,Central,Technology,Machines,136.1,1,0.3,-46.16
+3891aef5-ebe0-472c-8ec9-ea986581f934,7/22/2024,Same Day,Lee Obrien,Corporate,South,Technology,Accessories,786.67,7,0,153.94
+52ab793f-51ab-45e5-8b77-5e2415eb3a3d,9/24/2024,Standard Class,Frederick Johnson,Corporate,East,Technology,Accessories,428.19,9,0.1,-35.44
+14827a89-5e63-44c6-b0ac-79dd0b5aafef,1/14/2024,Standard Class,Haley Hood,Consumer,East,Office Supplies,Labels,231.23,2,0.3,-34.91
+bc5074ac-baa1-42ac-ac33-f6444053b188,3/26/2024,Same Day,Scott Scott,Consumer,Central,Furniture,Bookcases,436.1,3,0.1,91.47
+3d6e2667-b665-4d6e-9f39-ccaa580c79fc,9/8/2023,Second Class,Juan Smith,Consumer,West,Technology,Phones,915.09,1,0,238.22
+0c26e5d9-702d-488a-b97f-b3bb7ecc040c,7/17/2025,Second Class,Veronica Stevens,Corporate,East,Office Supplies,Storage,126.69,3,0.2,20.56
+3dbba3af-14db-4d22-95ea-e9d21e3d59d0,10/20/2023,Standard Class,Brittany Henson,Corporate,South,Technology,Copiers,998.62,3,0.3,143.45
+13bfa9fe-9cdd-4f6c-b0cd-c4a836a5be06,5/1/2025,First Class,Paul Calderon,Corporate,East,Furniture,Tables,233.24,8,0.1,234.29
+3fee2fc7-2e2d-4fdf-b57b-8a920a12f3b3,8/19/2024,Standard Class,Ryan Ramirez,Home Office,West,Office Supplies,Paper,502.66,9,0,140.2
+6f51ea78-fea2-433a-91d1-1bcd5a23754b,10/27/2023,First Class,Donna Weaver,Consumer,East,Office Supplies,Labels,456.35,6,0.3,67.53
+c707e77b-4bf0-4e53-b608-8c973380dcfc,7/13/2024,First Class,Julia Walters,Consumer,Central,Technology,Copiers,929.24,3,0.1,-43.28
+1e651ac1-043d-4c47-bb56-735e45c596d4,11/24/2024,First Class,Annette Quinn,Corporate,East,Office Supplies,Paper,713.9,7,0,160.16
+e139d15d-48d8-49ef-b7d3-16a43fafa217,2/26/2025,Standard Class,Abigail Nichols MD,Consumer,South,Office Supplies,Paper,101.31,6,0.2,185.31
+a52ba0ce-627b-485f-9f2d-e2750cbdc014,3/3/2024,Same Day,Omar Howard,Consumer,East,Office Supplies,Storage,481.04,5,0.1,282.25
+8bf06f64-b417-4592-b76f-c5b2acc512df,12/30/2024,First Class,Patrick Valenzuela,Consumer,East,Furniture,Bookcases,383.25,3,0.3,165.6
+acb5959f-4eb9-4768-84a5-b1c31095e497,4/15/2024,Standard Class,Mark Mitchell,Corporate,South,Office Supplies,Binders,502.71,1,0.3,226.76
+03f7ba05-cf4b-4315-a325-4d812bdfb727,10/7/2024,First Class,Holly Walters,Consumer,Central,Technology,Phones,390.62,2,0.3,288.85
+6544c97d-e078-4f97-a13c-121ccfdef303,12/3/2023,First Class,Kayla Jones,Consumer,South,Furniture,Bookcases,370.81,9,0.1,6.2
+ea455fc7-c80c-4483-b4dd-7624c3d9b3b0,3/28/2025,Standard Class,Randall Costa II,Consumer,South,Furniture,Tables,960.65,7,0,29.25
+c28d2ad5-3bd3-447d-90f0-c75d21d32e24,5/29/2024,Standard Class,Kevin Fuller,Consumer,West,Office Supplies,Labels,384.48,3,0.3,112.01
+9db3466d-1ba6-4c61-aaf9-4919e69b7971,5/13/2025,Same Day,Kyle Burns,Home Office,East,Office Supplies,Paper,204.03,10,0,190.43
+3856be31-f568-49c6-833c-14694f06ea18,10/9/2024,Second Class,Mary Simpson,Consumer,East,Office Supplies,Paper,832.88,9,0,-36.64
+8bc88bcf-7b1d-4049-bcc4-616df40d2a37,4/4/2024,Second Class,Angela Taylor,Home Office,South,Furniture,Tables,798.32,7,0.3,148.82
+d25ab049-30e9-4e17-b413-420866dfeb1e,4/6/2024,Second Class,Janet Brown,Consumer,Central,Office Supplies,Labels,534.74,9,0.3,-24.43
+bf401e04-b9f9-4ec6-90ae-265209cd3bdf,2/14/2024,First Class,Jeremy Swanson,Corporate,South,Technology,Copiers,283.36,7,0.1,270.72
+581ba307-4296-4873-b9d5-b552a867a0f0,1/7/2025,Same Day,Alan Berry,Home Office,East,Furniture,Furnishings,843.8,5,0.2,139.82
+26b61b06-a164-4f58-bb78-eb2d0ee5144d,5/5/2024,Second Class,Mark Johnson,Corporate,East,Office Supplies,Storage,630.42,7,0,137.07
+f20e8bda-39cc-4d88-832f-594d0b82b61c,12/24/2024,Same Day,Roberto Cooper,Consumer,South,Furniture,Tables,744.45,7,0.3,273.6
+e47638ec-22c7-4d04-ac32-faffa9fa4ea6,7/21/2025,Same Day,Jeffrey Howard,Consumer,West,Office Supplies,Storage,373.47,7,0.1,156.57
+ba626aee-542d-49c0-a629-d3322d4ba5a4,4/5/2025,Standard Class,Janet Ortiz,Corporate,West,Technology,Phones,647.17,8,0,18.49
+cdfa4cc8-8805-4e31-88a0-edce4384860c,2/26/2025,Standard Class,Dr. Olivia Cunningham,Corporate,South,Technology,Accessories,652.7,5,0.3,-37.78
+63eaa07f-f436-498e-a8af-e2b81f626a97,12/16/2023,Same Day,Charles Melton,Home Office,West,Technology,Copiers,379.53,3,0,164.6
+b3191702-bb80-498d-970d-a545839137a6,11/28/2023,Same Day,David Clayton,Home Office,South,Furniture,Chairs,490.34,2,0.3,140.72
+05a02c72-f22a-4fc6-bf2d-e8a82d20481a,4/22/2025,Second Class,Natalie Massey,Consumer,West,Office Supplies,Paper,206.25,1,0.1,236.64
+1417d4f9-b7c1-44fb-ab16-ad048fb87c76,7/1/2024,Standard Class,Linda Oliver,Home Office,East,Technology,Copiers,812.43,7,0.2,264.73
+9d6c84af-266b-4d37-b5c9-9b49751f7e54,11/14/2024,Second Class,Gerald Rojas,Corporate,Central,Technology,Copiers,272.81,7,0.2,86.59
+eeb3462c-a032-449d-86fa-fb60606375b8,6/25/2025,Same Day,Brandon Carter,Corporate,East,Technology,Copiers,699.27,3,0.1,-48.28
+81e774de-3c74-4119-b547-24dd269b6c3b,5/7/2024,Second Class,Paul Morgan,Home Office,East,Office Supplies,Binders,303.35,10,0.1,81.55
+6480fdc0-f1c5-4f44-be08-3c1bcda6a326,8/16/2023,First Class,Steven Pierce,Corporate,South,Furniture,Chairs,352.44,8,0.2,154.49
+88239867-c5dd-467b-88f1-100bfa3222c4,10/21/2024,Second Class,Taylor Johnson,Consumer,East,Technology,Machines,791.49,9,0.1,-40.98
+675e0c52-1eb9-4739-b8ac-dd816522ff46,4/30/2024,Same Day,Alex Singh Jr.,Home Office,West,Office Supplies,Paper,466.28,7,0.2,-42.59
+b3e4bd3a-94fe-41a0-ae2e-45a4ae4404d7,3/29/2025,Second Class,Whitney Gill,Corporate,East,Furniture,Furnishings,920.44,2,0.3,67.08
+571c9d78-8429-4eae-877e-5ea1c33993f2,5/30/2024,First Class,Valerie Clark,Corporate,East,Office Supplies,Storage,305.26,9,0.3,142.78
+ce0755e3-5456-4b12-bb52-451d90e7e1a1,7/23/2025,Standard Class,Michael Patel,Consumer,West,Technology,Machines,563.95,3,0.2,248.26
+ea96abe6-299c-416b-9a75-83c0e02a35e9,6/9/2025,First Class,Erin Burgess,Consumer,South,Furniture,Furnishings,423.58,7,0,42.93
+0d1f0a7f-d0fc-4922-95be-263b0253dc8c,10/16/2024,Standard Class,Gregory Carter,Consumer,Central,Furniture,Chairs,821.27,3,0,238.05
+c8649f78-7eaf-4679-92b0-49944b1dd9fd,6/13/2024,First Class,Victoria Smith,Consumer,South,Furniture,Tables,580.36,10,0.3,199.94
+711fa10a-0b29-45c6-918f-f3582408c3c2,11/10/2023,Standard Class,Adam Griffith,Corporate,East,Furniture,Furnishings,701.45,4,0.1,124.21
+d181d9bf-aa09-4a46-b25a-3c68e8ef99e9,12/31/2024,Second Class,Nicole Lopez,Consumer,South,Technology,Copiers,387.12,9,0.2,-17.92
+47595b01-6c83-4975-afa2-ce128c833848,5/10/2025,Second Class,Christopher Hopkins,Home Office,Central,Technology,Machines,965.39,3,0.1,50.77
+f110397a-1c2c-4a34-9466-5d45284b7bcd,8/30/2024,Standard Class,Kimberly Cruz,Corporate,South,Furniture,Furnishings,631.8,2,0.3,74.27
+48f3531c-4fb7-43bb-8408-c04c6f446806,8/15/2023,Standard Class,William Robbins,Home Office,Central,Technology,Accessories,460.33,6,0.3,218.56
+86fadb0e-89b1-40d4-8218-ca25f23db306,10/8/2024,First Class,Gordon Thornton,Corporate,Central,Office Supplies,Labels,164.6,3,0.2,276.51
+d840fccb-2446-4cee-8aa0-a6796e83a7b2,8/9/2023,Standard Class,Brittney Guerrero,Corporate,West,Office Supplies,Paper,154.48,7,0.3,112.69
+62574c5a-9033-44bf-8812-36e6ec77cfc8,5/11/2024,Same Day,Andrew Gaines,Home Office,Central,Technology,Accessories,512.34,6,0,-17.84
+cddb2316-cc68-4d3f-9d37-da5ca2fc7fe3,3/17/2025,Second Class,Alan Rice,Corporate,East,Technology,Machines,596.61,1,0.3,-17.28
+31cb5e8e-ae25-42ca-a894-8b4cf0fcccc6,12/7/2024,Second Class,Michael Smith,Consumer,West,Furniture,Bookcases,807.35,6,0,31.81
+e44a01f6-9251-4d08-bfcb-34fabc39e1b3,2/9/2024,Same Day,Tony House,Home Office,East,Furniture,Chairs,173.17,10,0.1,-21.45
+3c9a9236-72bb-47b3-92b9-573113f2dc86,3/4/2025,First Class,Sharon Jacobson,Home Office,South,Technology,Accessories,113.44,3,0.1,29.43
+f53fc3dd-19b5-4b7f-b47a-5dcecf709452,12/29/2023,Same Day,Thomas Reilly,Consumer,South,Technology,Machines,249.6,1,0.2,-40.01
+4598244b-f0bd-4405-a50d-d400a27ee80d,2/17/2024,Standard Class,Peter Kelly,Home Office,South,Technology,Copiers,658.71,10,0,38.1
+07b6e28f-4e98-4e25-9733-7a7c53e83663,8/21/2024,Standard Class,David Farmer,Consumer,West,Furniture,Chairs,639.78,3,0.3,22.48
+a2a7d0fc-c683-4d33-af84-439262f9dbb2,12/2/2024,Second Class,Melissa Carson,Corporate,East,Office Supplies,Labels,581.62,8,0,128.15
+d47133e7-5ac5-44f0-b71e-c087952b1ee1,10/19/2024,Second Class,Michael Murphy,Corporate,Central,Technology,Machines,172.44,5,0.3,-22.51
+ebc16f69-7946-4978-a5e9-675306389bd3,9/13/2024,Second Class,Brad Hancock,Corporate,West,Office Supplies,Labels,383.5,7,0,106.45
+30d6863f-11c2-42d8-8126-77895c6be596,2/12/2025,Same Day,Joshua Williams,Consumer,South,Furniture,Furnishings,279.01,8,0.3,-0.65
+f45aa79b-d855-4b35-9763-b159ed9a189a,8/24/2023,Standard Class,Taylor Joyce,Home Office,South,Technology,Copiers,619.47,3,0,15.66
+680aee2a-466b-406f-a2b4-d215c3c5707d,1/7/2025,First Class,Charles Delacruz,Consumer,Central,Office Supplies,Binders,84.85,10,0.1,218.01
+201910c6-29b4-4664-8f52-361d82f1240d,6/28/2025,Second Class,John May,Corporate,South,Technology,Machines,232.45,7,0,225.47
+bad4c288-0bf5-4ed8-b93c-2989c399fd7f,5/5/2025,Standard Class,Samantha Vazquez,Consumer,South,Technology,Accessories,194.54,10,0.3,264.6
+f31e2448-6323-457f-a197-b954b2835498,12/22/2023,Same Day,Kevin Miller,Consumer,West,Office Supplies,Paper,513.37,10,0.2,144.54
+43fd46ff-d034-49a4-aca7-23c48f4ed442,1/8/2024,First Class,Erin Erickson,Consumer,West,Furniture,Chairs,280.71,10,0.1,181.29
+ef7dee1a-8476-4f98-825d-e95fc846bf90,7/24/2024,Standard Class,Mrs. Stephanie Tran MD,Home Office,Central,Furniture,Furnishings,518.76,4,0.1,80.42
+83210210-a43c-491d-ad4d-a4ef95e38180,8/31/2023,Same Day,Emily Arroyo,Corporate,Central,Technology,Machines,853.7,8,0,1.3
+74e04bbb-ca80-43a7-a5fd-89c831610b3d,11/21/2024,Same Day,Jimmy Moore,Corporate,West,Furniture,Tables,897.52,1,0,92.15
+2287401b-a7bb-4a76-a9a4-a856556b20fa,8/9/2024,Same Day,Amy Miller,Home Office,West,Furniture,Furnishings,651.71,3,0.3,58.02
+d01e488b-00a1-402e-97e7-ef7b848610cf,3/28/2025,First Class,Jeffrey Gomez,Home Office,South,Office Supplies,Binders,764.67,4,0.3,165.95
+60c8e5a0-d560-464c-95f7-792a739ac9e2,9/5/2024,First Class,Ryan Fields,Home Office,East,Technology,Copiers,778.99,4,0,155.76
+05d156b6-ecee-438d-911f-cda922d80170,12/24/2023,Second Class,Alicia Blackwell,Corporate,Central,Office Supplies,Labels,154.68,8,0.2,257.31
+a5387901-69f1-4ccd-8b4c-ba0a317eeb1d,9/22/2023,Same Day,Rebecca Buck,Home Office,Central,Furniture,Furnishings,266.89,10,0.2,277.46
+b61b03e9-cb60-4efc-847e-330e99b702a2,12/13/2023,Standard Class,Russell Jones,Home Office,South,Furniture,Tables,110.13,9,0.3,102.14
+9aa909f1-5adf-4d04-b0d2-27180dd35d11,7/5/2025,First Class,Dawn Collins,Corporate,West,Technology,Phones,773.56,1,0,196.92
+6987b052-7421-4d3e-8dc3-9412d95e17e1,12/23/2023,Standard Class,Robert Lee,Corporate,South,Furniture,Chairs,159.66,5,0.2,165.66
+18a77594-5b8c-4949-9068-61d3633d9c54,11/8/2023,First Class,Alex Powell,Corporate,East,Office Supplies,Paper,203.35,8,0,173
+037e5725-e5a1-4dae-a747-795eb0c952af,4/11/2024,Second Class,Julian Savage,Corporate,East,Technology,Copiers,632.78,7,0,38.03
+dba45b5e-1498-465b-b9fe-0a1b7efbe877,9/14/2023,Second Class,Jennifer Bowers,Corporate,East,Furniture,Chairs,544.21,4,0.2,-16.11
+a5e327af-071d-4de6-8322-55eeeceb9505,9/8/2024,Second Class,Ronald Cook,Home Office,West,Office Supplies,Paper,429.08,10,0.3,71.95
+f7d870b6-78ac-4704-9936-5f61f484878d,8/30/2023,Second Class,Jose Ballard,Consumer,South,Technology,Copiers,836.81,3,0.2,146.38
+606e8502-002f-4cc4-896b-fafff5b7751f,4/23/2024,Standard Class,Joshua Thomas,Corporate,Central,Furniture,Chairs,83.35,10,0,52.34
+28b299bc-ebbe-4a41-8781-e11f2cb38568,12/14/2024,Standard Class,Terri Villa,Consumer,Central,Furniture,Tables,871.81,2,0.3,125.96
+7ba06f58-061a-48d1-b212-cc6f540988e7,6/24/2025,First Class,Jennifer Perez,Home Office,South,Technology,Phones,996.87,3,0.2,34.36
+2b863694-541d-4a81-8815-642ca2bb6283,2/6/2024,First Class,Christopher Fisher,Consumer,East,Technology,Copiers,656.51,5,0,254.8
+2353d455-90bc-4b66-a063-14505d005716,5/31/2024,Standard Class,Alexis Conrad,Home Office,Central,Office Supplies,Labels,96.01,4,0.1,40.85
+b7ed75b4-63d0-4ccd-afdb-4e0b01716f1d,4/18/2025,Same Day,Chase Johnson,Corporate,West,Furniture,Furnishings,290.79,6,0.3,261.28
+09c64c1d-00f2-4603-8295-1fe052c553b5,9/10/2023,Same Day,Ashley Carr,Corporate,West,Office Supplies,Binders,544.69,4,0.3,84.3
+c96ef1a5-ac70-4464-a734-f9bbc7405255,5/26/2024,Standard Class,Jennifer Bradley,Consumer,West,Furniture,Chairs,908.94,8,0,262.73
+3f7a38e0-b611-4bd6-953a-773aafb9f3a8,7/21/2025,First Class,Jordan Ferguson,Home Office,West,Technology,Machines,524.84,5,0.3,101.03
+90ec8374-6862-4c24-a13a-6ad812b34a24,12/28/2024,Second Class,Brent Huang,Home Office,Central,Office Supplies,Binders,242.34,3,0.1,229.63
+399bcb79-61ba-4a39-b89c-3c723ee29e68,7/16/2025,Standard Class,Matthew Sanders,Home Office,East,Furniture,Tables,222.19,7,0.1,35.17
+409b3c5b-d5e8-489c-91ab-249d94d50a99,3/6/2024,Second Class,Jacqueline Johnson,Home Office,West,Office Supplies,Paper,547.81,5,0,202.68
+e072caae-797c-47bf-8793-85209c921e7f,2/5/2024,Same Day,Levi Dillon,Consumer,South,Furniture,Chairs,530.25,4,0.3,136.63
+1b4e1428-a048-4bb2-b6d0-80c46409df32,9/23/2024,Second Class,Amber Reeves,Consumer,East,Technology,Phones,904.17,2,0,286.55
+bb22fa31-6bc9-4970-848a-e37406dc1579,6/10/2025,Same Day,Jessica Garcia,Home Office,Central,Furniture,Furnishings,985.45,6,0.3,40.39
+29502326-7644-4183-9aab-d22d75ef8aab,12/14/2023,Second Class,Jason Lawrence,Home Office,West,Furniture,Tables,865.1,1,0,192.59
+c30759a4-48a1-43ab-9d55-daaffefc5b4a,8/30/2024,Second Class,Jacob Thomas,Home Office,Central,Furniture,Furnishings,62.82,3,0.2,183.4
+a1595b4f-7901-426f-8421-325a5b8d11ba,9/10/2024,Standard Class,Christina Bernard,Consumer,East,Technology,Copiers,505.48,4,0.3,68.78
+531da6ac-956c-4129-b934-718f2d492ca2,3/21/2024,Second Class,Andrew Arnold,Corporate,Central,Technology,Machines,940.68,6,0.2,248.61
+44e1b08c-6919-4a8a-aea6-231508ef444a,5/22/2024,Same Day,Hannah Anderson,Home Office,South,Office Supplies,Storage,710.76,9,0.2,186.1
+07fe6a4e-2a6f-4e47-9b61-f92b9cf600ec,7/4/2024,Second Class,Julie May,Corporate,West,Office Supplies,Paper,301.9,3,0.1,232.7
+c71d92d6-13ec-4718-ae4a-741ab5004950,6/30/2024,Standard Class,Kristen Jackson,Corporate,South,Office Supplies,Storage,336.57,9,0,226.31
+079be4e5-3a6e-4f12-aa1a-ce85351c5aac,9/16/2024,Same Day,Johnny Yoder,Home Office,East,Furniture,Bookcases,67.36,10,0,249.49
+b7691470-49bc-44a8-bc62-84a89f93e802,4/12/2025,Second Class,Bryan Estes,Home Office,West,Furniture,Tables,911.85,6,0.2,-46.85
+c5fee487-68ab-4281-968d-2bc2dac7c336,6/5/2025,First Class,Christopher Burton,Home Office,West,Office Supplies,Binders,839.7,5,0.1,87.57
+b1f5d7d0-887b-4cca-94f0-2dc4f7f1bb27,11/25/2023,Standard Class,Victoria Manning,Consumer,South,Technology,Copiers,792.96,1,0.1,-45
+ea31e67a-e168-4205-bc0a-94de4e245cf7,5/25/2024,Standard Class,Travis Hunt,Home Office,West,Office Supplies,Labels,877.07,7,0.1,61.74
+68032f7e-fef0-4b04-a8fc-642af6f25926,4/27/2025,Second Class,William Hernandez,Home Office,South,Furniture,Furnishings,607.46,4,0,-31.04
+b4577bf7-a251-40a8-9870-c707955fbc33,7/31/2025,Second Class,Ashley Maxwell,Home Office,East,Office Supplies,Binders,448.35,6,0.1,200.05
+a4f0d9c2-9885-4c7f-b475-a526b2b4c281,11/15/2024,Standard Class,Mrs. Melissa Mendez,Home Office,Central,Technology,Accessories,511.74,8,0.2,44.35
+0938ad77-cb18-46a4-95db-4487603803f3,8/13/2023,Same Day,Jack Sharp,Consumer,East,Office Supplies,Binders,536.81,9,0.3,162.8
+73df770a-ad0c-4bfc-9baf-01f1517fa07e,5/17/2024,Same Day,Dawn Tucker,Consumer,East,Technology,Accessories,605.3,2,0.1,211.36
+28b74f3d-ec38-46bc-ba8d-1c00c6962905,10/14/2024,First Class,Stephanie Deleon,Home Office,South,Technology,Copiers,299.12,2,0.2,128.18
+2b02237e-e2cd-459a-abba-80d2820bc51d,8/25/2023,First Class,Sarah Johns,Consumer,East,Office Supplies,Binders,975.03,3,0,92.84
+a9204633-9bb6-4cd2-a8ad-c28f8463416a,1/13/2024,Standard Class,Michael Baker,Home Office,West,Technology,Phones,130.82,7,0.1,-32.95
+636241c3-eb6e-49e0-a25f-545796625aa1,12/16/2023,First Class,Krystal Hendricks,Home Office,South,Technology,Phones,175.86,5,0.3,91.65
+a4e0ee5b-1638-425c-8d66-65d8edf2a720,11/3/2024,Same Day,David Marks,Home Office,West,Office Supplies,Binders,582.54,3,0.1,155.99
+1a0ff218-9eb8-4325-badd-8fed0a02da60,2/29/2024,Same Day,Katherine Newman,Corporate,Central,Furniture,Chairs,290.08,7,0,252.72
+3ad23fbf-2e57-4864-83eb-280e79017990,9/28/2024,First Class,Eric Lynch,Home Office,Central,Furniture,Chairs,196.78,3,0.1,278.4
+119fc1c4-74f8-457b-a4c5-82caeab3c4d8,9/27/2023,First Class,Keith Ortiz,Home Office,Central,Furniture,Bookcases,845.68,6,0,-19.85
+3aca43f2-7b77-4bf2-83f9-8cbd179d221d,4/28/2025,Same Day,Charles Cain,Corporate,South,Furniture,Bookcases,497,9,0,-21.7
+0e8472a7-dd33-4379-a88f-58c1237d7b90,5/5/2025,Same Day,Laurie Gonzalez,Home Office,South,Technology,Machines,573.72,9,0,267.26
+8eeb3fd8-6783-40c3-9cae-667e0876daaa,1/29/2025,Standard Class,Katherine Vaughn,Consumer,East,Furniture,Furnishings,186.01,1,0.3,175.59
+58e760bf-8f3e-44f4-b914-0a61ee65afeb,6/14/2025,Standard Class,Shelia Jennings,Home Office,Central,Furniture,Chairs,384.62,8,0.3,157.02
+d6ada066-7f6b-451b-ba05-c0b73ddf55b2,4/2/2024,Standard Class,Adam Kelly,Consumer,East,Technology,Machines,738.94,6,0.2,227.37
+57435d9c-ed30-42ed-824c-6948f474b1a4,10/15/2023,First Class,Kenneth Perez,Corporate,East,Furniture,Tables,399.59,10,0.1,141.01
+dc58ea6a-6193-4b51-b6ac-a9b45e146c30,3/15/2025,First Class,Dwayne Gonzalez,Home Office,Central,Office Supplies,Binders,87.76,6,0.1,69.32
+e166c6ab-a8f6-44bd-bb2a-a677c6b7e7cb,4/3/2025,Same Day,James Anderson,Consumer,West,Technology,Machines,671.63,8,0.2,189.2
+5ae52530-66b4-4fc6-9e94-eb4bc74f73ca,8/27/2024,First Class,Crystal Fletcher,Home Office,South,Office Supplies,Paper,549.62,3,0.3,193.37
+6e927501-5bd7-4dc6-aa75-e34da1d53402,3/7/2024,Second Class,James Miranda,Consumer,South,Office Supplies,Storage,998.87,10,0.1,164.05
+1af4321a-ddd3-4779-8879-996dfe38f4eb,8/11/2024,Same Day,Barbara Moore,Home Office,West,Technology,Copiers,536.78,7,0.1,79.02
+2fdb5c0d-be4a-465e-be58-1dd5eed15368,7/27/2025,Second Class,Kathryn Rodriguez,Corporate,West,Technology,Accessories,559.64,6,0.3,33.36
+76fe579f-6382-43b5-b9ad-f8c56247b40d,9/6/2024,Standard Class,Timothy Duarte,Consumer,West,Technology,Accessories,851.87,5,0.1,137.78
+acf606fc-387c-4f02-9e3b-3f04d4188645,6/10/2024,Same Day,Katelyn Edwards,Corporate,West,Office Supplies,Binders,707.24,10,0.2,161.83
+78c5a976-1786-42e8-806b-8fd6af157ed9,4/7/2024,Same Day,Travis Hoover,Consumer,Central,Office Supplies,Binders,420.2,9,0.1,73.88
+934c472a-0c72-4e13-bbf2-8c1c6e6d086c,3/26/2025,First Class,Brandon Gonzalez,Consumer,West,Technology,Copiers,958.76,10,0.1,246.42
+2e4a6e78-1cf4-48ed-adb6-de2153a9ec5d,4/15/2025,Standard Class,Alyssa Benton,Home Office,Central,Technology,Phones,704.2,7,0.2,246.97
+01275a63-88da-491b-a1f6-c8770212585b,11/13/2023,First Class,Larry Donovan,Consumer,East,Office Supplies,Storage,367.91,3,0.2,165.25
+7751b3fa-bdb6-4ff3-94e1-67063309a536,1/5/2024,Standard Class,Kelly Howell,Home Office,South,Office Supplies,Storage,860.11,8,0.2,27.13
+2d58bce9-8974-4cd7-9118-68f86a4ace0e,7/24/2025,First Class,Timothy Reyes,Home Office,East,Office Supplies,Binders,530.82,1,0.2,284.49
+35c9599f-6f91-49cf-8018-3cfeceb09220,5/27/2024,Second Class,Amanda Blevins,Consumer,East,Office Supplies,Binders,799.26,5,0,235.52
+b42fb357-58d9-4f4a-9533-1356074f3be0,5/16/2024,Second Class,Megan Davidson,Corporate,Central,Technology,Accessories,200.81,3,0.1,-2.08
+40709bd4-1790-46b7-845c-21e7988d0e4a,10/24/2023,Same Day,Denise Schwartz,Corporate,West,Furniture,Bookcases,747.7,5,0.1,-22.55
+22ca9fe8-a8aa-4d13-85a9-18d19eede43c,5/25/2024,Second Class,William Flores,Consumer,East,Office Supplies,Storage,383.88,8,0.1,214.38
+1eceb5e5-8018-41f4-820d-15c66bd1f046,10/12/2024,First Class,Thomas Martinez,Home Office,Central,Office Supplies,Labels,802.19,4,0,262.99
+2dbdb6e5-7844-42ac-b29b-d820e4ad24e2,7/23/2024,Same Day,Betty Scott,Consumer,West,Furniture,Chairs,510.72,1,0.2,282.35
+55e9718e-8164-40fa-90a2-b8e1141bd896,5/2/2025,Same Day,Cynthia Wright,Corporate,South,Office Supplies,Paper,269.87,5,0.1,-14.87
+69083bd6-ef61-4cac-8674-d2447b056d02,8/23/2023,Standard Class,Stephen Tran,Home Office,Central,Technology,Copiers,256.98,9,0.3,-27.08
+72323dc9-c677-41b2-83a3-1607f5652d00,1/25/2024,First Class,David Alvarez,Home Office,West,Technology,Phones,729.92,8,0.1,97.89
+5c27761d-4894-49fc-b0df-67b93a6f36fa,12/24/2024,Second Class,Dr. Charles Decker,Home Office,East,Office Supplies,Paper,301.81,6,0.3,129.16
+4cc672fc-3006-4f85-966a-1a98af3b5a91,7/29/2025,Same Day,Megan Shah,Home Office,West,Technology,Machines,783.62,9,0.1,179.62
+559de204-0964-4b31-97c2-747f27b51ee7,6/10/2025,Same Day,Caitlyn Yoder,Consumer,South,Technology,Machines,243.27,2,0,137.36
+69560c06-3008-4519-ad83-095163eaa005,8/24/2024,Second Class,James Cobb,Consumer,West,Furniture,Furnishings,271.36,2,0.3,92.27
+56c6544d-f60c-4881-85ac-7520cd4668fe,6/24/2025,Second Class,Sandra Lopez,Consumer,South,Office Supplies,Paper,136.31,2,0.1,161.33
+ec4f4490-84ea-4943-aee6-6e2153fb2ed1,9/29/2024,Same Day,Linda Hamilton,Home Office,Central,Office Supplies,Storage,689.02,8,0,72.78
+7e525e4f-9e20-4161-b050-eb01a22fc818,7/3/2025,Second Class,Tanya George,Corporate,West,Furniture,Chairs,542.05,4,0,0.17
+e7aad070-7cdd-44cc-be33-2f35086c9768,11/16/2024,First Class,Kristi Gonzalez,Home Office,Central,Technology,Machines,844.13,5,0.3,65.17
+3e2b6653-2258-4df3-8ff0-952a0b2591c4,7/14/2024,First Class,Lisa Guerrero,Home Office,East,Office Supplies,Labels,835.3,6,0,30.53
+c1da8d39-f735-4626-9ca8-b6fd1beaf9cf,9/8/2024,Second Class,Matthew Mcneil,Consumer,South,Furniture,Furnishings,318.77,9,0.2,208.72
+7e5168dc-5690-474d-aeda-b7b5e2aa55a7,1/18/2025,Standard Class,Jaime Bridges,Corporate,East,Furniture,Chairs,391.52,4,0.1,298.15
+705bacc2-640c-420c-b02a-5b67b7ae7758,1/1/2025,Same Day,William Jones,Corporate,East,Office Supplies,Storage,185.59,2,0.2,170.31
+c06bad38-1d01-4478-8110-412c38431ed6,12/3/2023,Same Day,Jennifer Marshall,Corporate,West,Furniture,Tables,606.14,10,0.3,42.71
+5e2d2454-e462-42e7-b5c3-de958a647b9f,2/1/2025,Second Class,Jared Miller,Consumer,South,Furniture,Chairs,920.27,9,0.3,277.92
+dfb87708-91d2-425a-95e1-9cb6698eecba,4/10/2025,Same Day,Daniel Smith,Home Office,East,Furniture,Bookcases,698.34,2,0,123
+87e51bbc-22e9-4671-ab34-1860fefd320b,12/16/2024,First Class,Elizabeth Stephens,Home Office,East,Office Supplies,Binders,492.37,5,0.2,195.95
+f8542953-9ad7-4702-940a-642e10e857f8,2/22/2025,Second Class,Adrian Barnes DDS,Home Office,East,Technology,Accessories,694.88,10,0.1,284.12
+05f2b928-beb9-49e2-956e-3ae54fe4b735,3/23/2025,First Class,Lisa Glenn,Consumer,West,Office Supplies,Paper,721.62,3,0.1,246.88
+833cf90f-f555-4628-9d15-3fb4968051b7,5/16/2024,First Class,David Watkins,Consumer,Central,Office Supplies,Paper,140.69,10,0.3,152.02
+fb2323e7-d6a2-4379-a0c6-a8a74748f7ea,1/22/2024,First Class,Paul Pennington,Home Office,East,Technology,Machines,184.29,8,0,71.46
+438dc8b1-9719-44f8-92fb-05ca3a724b9f,7/31/2025,Same Day,Christopher Sims,Consumer,Central,Technology,Machines,670.26,4,0,157.39
+f489362c-1034-4193-bc2b-940d9045a445,9/17/2024,Second Class,Francisco Daniel,Corporate,Central,Furniture,Tables,975.38,1,0.2,97.29
+9b6e83a9-6f2a-43b2-9dd9-5d4c0637fdca,1/2/2025,Standard Class,Brandi Thomas,Home Office,South,Office Supplies,Paper,927.81,5,0,105.81
+6e05724d-b49b-43d5-9e70-9e1907f79ee0,2/13/2024,Second Class,Dillon Cruz,Home Office,Central,Office Supplies,Labels,908.11,5,0,78.77
+9dbdc6ff-5fad-4a0d-8aa8-3cd65804a881,4/19/2025,Same Day,Natasha Weaver,Home Office,South,Technology,Phones,99.37,5,0.3,113.87
+8d5f52c0-83f0-4a77-96b8-002a0f424ffa,8/15/2023,Second Class,Jon Johnson,Consumer,Central,Office Supplies,Paper,151.63,7,0.2,19.24
+233e3834-54e2-4ea6-8202-faf9dcebef56,4/28/2024,Same Day,Ariana Hoffman DVM,Consumer,South,Technology,Copiers,304.73,3,0,22.71
+920c904e-4063-4525-9152-797ec20166e3,10/24/2023,First Class,Shannon Willis,Corporate,Central,Technology,Phones,356.47,4,0.2,93.61
+d733f669-852d-4585-88df-6b197c3ad037,4/3/2025,Second Class,Brent Huff,Corporate,South,Furniture,Chairs,469.34,6,0.3,247.18
+b1954990-2d5c-4415-bedc-b8f9378b094c,1/1/2025,First Class,Jennifer Lynch,Consumer,South,Technology,Copiers,174.47,1,0.3,179.1
+28702bb1-5931-49b4-b061-46ffbecba4c8,3/1/2024,First Class,Stephanie Dickson,Corporate,East,Furniture,Furnishings,691.55,5,0.1,55.48
+37503d77-3367-4754-9a2e-6e6c8c1a612b,7/31/2024,Standard Class,Victoria Hill,Consumer,West,Office Supplies,Binders,51.45,6,0.2,108.32
+001debf6-c503-4cb5-86b4-195caa19af26,10/8/2023,Standard Class,Erin Brennan,Home Office,South,Furniture,Tables,298.45,3,0.3,90.11
+08fce7af-52c1-43c7-b33c-4233c833b07e,10/9/2023,First Class,Ebony Wilson,Corporate,West,Furniture,Chairs,346.85,2,0.2,261.09
+338f8437-faa2-4bad-867a-6bdfb63c1dd8,9/6/2024,First Class,Sharon Davis,Consumer,East,Furniture,Bookcases,699.81,8,0.1,8
+68bfbf7e-d4dc-4301-882a-b92580b2db0c,11/8/2023,Same Day,William Barajas,Home Office,East,Technology,Accessories,582.68,1,0,-14.84
+a0d9da58-3db4-4b81-8beb-cf4f2c94151d,7/9/2024,Second Class,Donna Johnson,Corporate,South,Furniture,Furnishings,268.05,10,0.2,15.3
+44f06c4e-d87d-4afc-a370-5e8a021ac45b,10/3/2023,Same Day,Mary Stewart,Home Office,West,Office Supplies,Binders,319.13,9,0.2,115.52
+49954cf1-faaf-400c-a74b-3d208c3fa29f,9/11/2023,Standard Class,Danielle Beasley,Corporate,Central,Office Supplies,Storage,786.63,3,0.1,265.03
+98decbf6-4273-4d1c-a3d8-3f2284403b37,9/17/2023,Standard Class,Jennifer Aguilar,Corporate,Central,Technology,Phones,691.82,1,0,110.75
+e9184b9f-5010-49e2-b367-dbe240e3469f,4/24/2025,Second Class,Stacy Erickson,Corporate,Central,Office Supplies,Paper,574.13,1,0.3,94.88
+854df9b6-2b66-41c0-9fdd-53296c749cf4,9/13/2023,Standard Class,Robert Reyes,Consumer,West,Technology,Machines,588.75,2,0.3,297.21
+1932263c-4eec-45b0-94c3-0b503d0daad0,5/6/2025,Same Day,Carl Kim,Home Office,Central,Office Supplies,Binders,247.47,7,0,140.59
+86861f29-5cb7-4bb9-80ff-34b4e4bd7d57,6/21/2024,First Class,David Campbell,Consumer,Central,Office Supplies,Labels,840.19,7,0.3,196.39
+b287c440-7881-407d-ae77-1359677abeb7,8/1/2025,First Class,Carly Eaton,Consumer,East,Office Supplies,Labels,378.83,7,0.3,223.56
+3fccb2c1-33d4-4096-9b78-01ea86343347,11/30/2023,Standard Class,Eric Thomas,Corporate,South,Office Supplies,Paper,576.1,7,0.2,185.67
+8b4eb003-401a-4e8a-bba0-fd458d3ac4b9,8/26/2023,Same Day,Sean Bowen,Corporate,Central,Furniture,Furnishings,496.2,6,0.2,96.56
+f190cb53-b489-45c7-a22f-6e82ecdd001e,12/4/2023,Standard Class,Justin Ibarra,Consumer,South,Office Supplies,Paper,467.19,8,0.2,-26.96
+beb778d6-2b02-4118-ae63-ad3a94d7f681,2/13/2024,Second Class,Patricia Lindsey,Corporate,East,Furniture,Bookcases,643.66,3,0.1,237.63
+bdf2b5a1-b57a-4c03-8b85-eda6db0198ff,8/21/2023,First Class,Rachel Boone,Consumer,East,Technology,Phones,267.39,3,0,178.97
+618a4763-2af5-45a3-a97b-85380ff73f25,8/31/2024,Same Day,James Fox,Consumer,Central,Office Supplies,Storage,427.01,5,0,5.79
+16018cc6-db16-4641-a074-17e71a608f0d,9/21/2024,First Class,Roger Miller,Corporate,Central,Furniture,Chairs,747.03,5,0.2,86.92
+3e37355e-fbdc-478a-bf33-551df6292535,3/6/2025,Standard Class,Michael Rollins,Corporate,East,Office Supplies,Labels,106.86,5,0.1,275.51
+65739938-a96e-4bf4-9865-23b8f9154865,2/21/2024,Second Class,Stephanie Moore,Corporate,East,Technology,Copiers,452.75,1,0,79.1
+dba620f1-35bb-4db0-bda3-14883e1fa8ac,9/9/2023,First Class,Amy Lamb,Consumer,East,Technology,Copiers,643.49,3,0.1,114.41
+735b3a80-3fbd-4eed-b23d-c8f5b17078ee,2/6/2025,First Class,Pam Taylor,Home Office,West,Furniture,Tables,805.81,2,0,162.63
+4a0609aa-827a-4d0d-a150-93b0a07aeb89,8/15/2023,Second Class,Heather Howard,Consumer,South,Office Supplies,Binders,461.19,2,0.3,201.17
+8072b635-4c1f-49df-b6b4-160bd466c772,12/15/2024,First Class,Brandi Mendoza,Consumer,Central,Technology,Accessories,743.38,7,0.1,-21.74
+dafd518d-d55f-4e0e-af6b-e029bbef627f,1/7/2024,Second Class,Gina Turner,Consumer,South,Office Supplies,Binders,901.55,9,0.2,146.59
+4bc01de3-d197-4561-b9b6-8b9523aa9e67,8/2/2025,Standard Class,Susan Bailey,Consumer,East,Office Supplies,Storage,194.86,7,0.2,207.32
+6557338d-6175-416a-9a64-2c24a34acc3e,10/27/2024,First Class,Steven Evans,Consumer,East,Technology,Copiers,185.97,4,0.1,15.18
+d7e23908-9090-4244-81d4-4db0d09bf39c,2/3/2024,Second Class,Daniel Robertson,Corporate,Central,Technology,Machines,826.48,1,0.1,271.12
+98ecdbc6-cec7-490b-a3e8-6d638278e1e5,9/9/2024,Second Class,Kim Pruitt,Home Office,East,Technology,Copiers,526.59,8,0.1,171.3
+79d1b233-a5c0-4ecf-938a-1bdbd610de6d,7/17/2025,First Class,Jeffrey Bryant,Home Office,West,Technology,Accessories,384.99,7,0,285.1
+ca19e5a8-0d5a-4ad3-86d7-7094a6894303,2/21/2025,First Class,David Vazquez,Home Office,Central,Technology,Copiers,269.99,1,0.3,137.98
+1a6c3c25-98e1-4bc0-b385-89c704ade7b7,5/30/2025,First Class,Riley Smith,Home Office,Central,Furniture,Bookcases,736.55,6,0.3,-47.28
+e55b88ff-f086-4962-b771-f867dfa2e52b,12/26/2023,Second Class,Susan Stanley,Home Office,West,Office Supplies,Labels,290.72,9,0,9.83
+024e8609-4486-4d26-8fd0-92769c017e5d,1/9/2025,Same Day,Alice Lawson DVM,Corporate,East,Furniture,Chairs,295.15,1,0.1,65.29
+f65a1a2a-4f76-4aac-9ec2-2e0cd4cd82fa,5/4/2025,Second Class,Rodney Rodgers,Consumer,West,Technology,Accessories,481.19,9,0.3,157.6
+9502e1d5-167a-4089-9ace-cdbfdbb59fc2,7/5/2024,Standard Class,Melissa Tate,Consumer,East,Technology,Copiers,447.85,3,0.3,254.3
+45c55e39-881d-4ee1-9808-2cf303a769aa,5/5/2024,First Class,Sheila Cruz,Home Office,West,Furniture,Furnishings,633.91,8,0.3,215.15
+2dc6c2ac-cbae-4e93-af39-c04551bb91c1,8/24/2024,Same Day,Lisa Wagner,Corporate,South,Furniture,Tables,835.93,4,0.2,-27.89
+e919b5aa-f0c9-4bea-a0a1-f43f9638a3c7,6/3/2025,Standard Class,Aaron Graham,Home Office,West,Furniture,Chairs,143.81,3,0.2,11.73
+a5cbed9f-a579-4917-8806-989a9abf3e69,12/20/2024,Standard Class,Kathryn Barnes,Home Office,South,Technology,Machines,515.97,2,0.2,161.84
+a0536c6c-ea87-43d2-a208-47d854ed1b3b,7/24/2025,Standard Class,Chelsea Brown,Corporate,East,Technology,Copiers,524.95,9,0.1,97.66
+fa9fcece-50ed-4af2-a35f-6be1f8b55fb5,12/27/2024,First Class,Katelyn Olson,Consumer,South,Office Supplies,Storage,577.77,5,0,-39.74
+e5540022-4502-47f8-94a1-396ce9abfb0d,12/18/2024,Standard Class,Robert Moore,Home Office,South,Office Supplies,Storage,547.73,9,0.3,152.36
+8f15c995-424a-4898-832e-9e1e1b908d6d,2/10/2025,Standard Class,Jerome Lambert,Consumer,Central,Office Supplies,Binders,458.91,4,0,7.86
+c42b43fa-6b4d-49de-ac7b-009c9b83a437,11/11/2023,Second Class,Robin Schroeder,Corporate,Central,Office Supplies,Storage,853.72,3,0.3,223.87
+1c87284d-c5fa-4ac9-95a3-7efe1cc7e2b6,5/17/2025,Standard Class,Victor Phillips,Home Office,West,Technology,Machines,786.49,6,0.2,87.84
+c3ac232c-af40-4e52-999a-1949ba9d82b8,6/30/2024,Standard Class,Richard Reid,Consumer,West,Office Supplies,Binders,188.13,6,0.1,-34.5
+cd43cfeb-8938-4b90-9341-45328252f723,10/2/2023,First Class,Lawrence Beltran,Home Office,East,Technology,Machines,182.32,8,0.1,147.1
+1f742e70-e36b-4a5f-a374-6dddf4105d94,6/16/2024,Standard Class,William Blackwell,Consumer,South,Furniture,Bookcases,917.19,1,0.2,-13.86
+23f3e5ae-d1de-4fa8-a1c5-63425033b5a4,10/10/2023,Standard Class,Maria Brady,Home Office,Central,Furniture,Chairs,996.43,6,0.1,219.68
+69946c6d-3590-42e5-8c78-0f2f39a11816,7/15/2025,Same Day,Alyssa George,Corporate,West,Office Supplies,Storage,136.76,5,0.3,101.18
+bb2c2c42-8f6d-4117-a1ea-a1fa663eab2b,2/1/2025,Second Class,Jared Levine,Corporate,West,Technology,Machines,773.86,4,0.2,-24.9
+0e05f6b9-8bdd-4b9d-bc2c-d5c7d5562dab,3/3/2025,Standard Class,Sherry Thomas,Corporate,Central,Furniture,Furnishings,809.9,8,0.2,36.11
+a4ed017b-208a-488e-a6e4-ac85f10185fd,1/13/2024,Standard Class,Caroline Davis,Consumer,South,Technology,Accessories,196.63,9,0.3,205.21
+40b1f64d-4493-4c86-89ad-ce957837e506,1/16/2024,Standard Class,Adam Fields,Consumer,Central,Furniture,Chairs,938.33,2,0,82.59
+c7361a75-c61b-4c77-8602-15be0d326347,9/28/2023,Standard Class,Margaret Moore,Consumer,West,Technology,Copiers,675.44,5,0.1,9.41
+81de9808-c2ff-447b-9527-b331240eb6c1,11/17/2023,Same Day,Ashley Cook,Consumer,East,Office Supplies,Paper,727.35,5,0,-32.15
+d66a45e9-52c5-4809-920e-ab0ebd8744d8,11/25/2023,Same Day,Paul Miller,Corporate,South,Office Supplies,Binders,680.02,3,0,272.48
+54f1a7a3-7378-46ca-80fd-8aaa3504e26c,1/15/2025,Same Day,Mr. Bradley Stewart,Home Office,East,Furniture,Chairs,317.25,10,0,25.92
+8ace37d3-673e-4518-86cb-b1796239f30a,8/11/2024,Same Day,Kelly Knox,Consumer,South,Office Supplies,Labels,717.53,6,0.1,176.38
+d429e0c9-664c-4ba8-a4ef-edef24cb0b4e,6/14/2025,Second Class,Brittany Jones,Consumer,East,Technology,Copiers,250.85,9,0.2,186.51
+a5005582-6250-49f9-88d1-7e6327e8aeae,10/17/2024,Standard Class,Barry Adams,Home Office,South,Technology,Phones,807.19,5,0.3,233.11
+aa648f16-f035-4088-9a2b-f7fe4d7e4449,6/10/2025,Second Class,Jennifer Briggs,Corporate,West,Furniture,Bookcases,932.93,2,0.1,270.53
+9f519184-e79d-4d5f-ab6f-c9e7be725448,8/1/2024,First Class,Crystal Shaw,Corporate,West,Technology,Machines,165.03,3,0.1,32.9
+fa29559d-c81a-48a6-a245-b749b9a6edc1,5/15/2024,Same Day,Jose Wright,Corporate,South,Office Supplies,Labels,906.33,5,0.2,-43.62
+5e349e31-1c67-456d-b9ac-d84313b2cc15,7/8/2024,Standard Class,Dana Johnson,Consumer,East,Office Supplies,Paper,346.19,3,0,-33.01
+0a4e6eb7-f97b-4d62-9c95-27d081ffbbc1,10/20/2024,Same Day,Tommy White,Corporate,Central,Office Supplies,Storage,265.4,6,0.3,0.69
+c187715f-7baf-404d-bc6d-74a844ee5071,7/15/2025,Same Day,Jennifer Shepherd,Consumer,East,Office Supplies,Binders,129.85,1,0.1,217.75
+a78c1cda-a783-4837-bc74-dbc2c504644f,8/9/2024,Standard Class,Stacy Vega,Corporate,West,Furniture,Chairs,777.63,1,0.1,206.19
+b9c3a78f-c8d3-4cee-9370-c51fd8e2ba4c,12/7/2023,Standard Class,Paige Castillo,Corporate,West,Technology,Machines,422.53,1,0.1,149.14
+2a364435-eda0-4e30-bf74-1d1ca8936bd3,5/13/2025,Same Day,Dwayne Johns,Consumer,West,Technology,Phones,110.24,3,0.2,212.64
+06fccff0-e9e4-406c-b689-0df97bd37c4b,2/4/2025,Standard Class,Marcus Petersen,Home Office,South,Technology,Machines,516.6,5,0.2,105.28
+7111f1d1-9c8f-4812-ac64-5b82abbebd4f,4/5/2024,Same Day,Veronica Bradley,Home Office,Central,Office Supplies,Labels,933.33,5,0,24.92
+24e2e13a-a0e5-4d8c-9d75-24bcdd82016d,9/5/2024,Standard Class,David James,Corporate,South,Office Supplies,Storage,752.37,3,0.1,117.06
+f66b72a9-4142-452b-b61c-57ab3d992624,2/8/2024,First Class,Sharon Dyer,Corporate,West,Furniture,Tables,607.89,3,0.3,-7.51
+996d6642-3cf8-4ff0-b49d-f1fff13a9049,4/23/2024,Second Class,Brianna Sanchez,Consumer,East,Furniture,Furnishings,540.09,2,0,259.07
+8ce67bdc-41b7-4448-8286-2234d81580dc,12/17/2023,Second Class,Michelle Wilson,Home Office,West,Office Supplies,Paper,663.78,6,0,-16.47
+346eba31-7ad5-4f81-b267-8417ec023a99,1/23/2025,Standard Class,Hunter Wright,Home Office,West,Technology,Accessories,626.87,10,0.3,161.07
+7f29e86c-8a73-4eaa-96bb-4fb0cd59bece,7/7/2025,Same Day,James Hunt,Consumer,West,Furniture,Tables,943.42,3,0.1,273.62
+50b91e51-681e-4658-9813-a70f5a9c60b5,2/22/2025,Standard Class,Corey Gonzalez,Consumer,South,Technology,Copiers,987.72,6,0,214.11
+8ea5e386-d8ce-4d9a-a9de-b76ad4ce14b3,7/25/2024,First Class,Jonathan Barker,Consumer,Central,Technology,Phones,463.44,4,0.2,274.16
+d9371f2a-506e-4fc6-905d-2cb96b76911f,1/9/2025,Standard Class,Melissa Terry,Consumer,South,Office Supplies,Binders,627.62,5,0.1,84.27
+1d72e0fe-ea28-4858-9d07-edc60df099c5,6/28/2025,Standard Class,William Hines,Corporate,West,Office Supplies,Binders,979.24,9,0.2,280.34
+7028dab4-8f0c-417a-b85f-2ec49d6fe1b5,3/31/2024,Second Class,Jennifer Hendricks,Home Office,Central,Furniture,Tables,696.11,8,0,226.94
+ad283c0d-f230-400a-b86b-01c05ffe6c11,10/13/2023,Standard Class,Whitney Tyler,Consumer,South,Technology,Machines,865.73,8,0,-3.86
+047cd56e-fd6c-4364-8191-cbeb175bf448,5/29/2025,Standard Class,Kayla Sosa,Home Office,West,Technology,Copiers,514.74,8,0,163.15
+188417d8-fe9f-4ff6-98bc-2c7ad112460c,7/4/2025,First Class,Alicia Kramer,Corporate,West,Furniture,Furnishings,954.31,3,0,97.41
+4fe5143b-bae8-499f-aee0-5fb7d2d6840d,10/15/2023,Second Class,Sheila Mckinney,Corporate,Central,Office Supplies,Storage,175.61,9,0.2,294.04
+f13a2ff3-9365-4891-a460-0a02c5acc612,7/25/2025,First Class,Kim Lin,Consumer,East,Furniture,Chairs,242.11,4,0,227.7
+28a3938c-4ba4-45e2-8718-e12c32a564ff,7/10/2025,Standard Class,Trevor Taylor,Corporate,Central,Technology,Copiers,470.78,9,0,59.04
+7efa4e99-4204-4f8c-ba72-a669e03cc361,4/8/2025,Second Class,Nicholas Nelson,Home Office,South,Technology,Machines,64.11,10,0.3,296.81
+d7ea0686-e5f1-4395-a2e7-ee5914147ca8,1/1/2025,Standard Class,Tristan Gonzalez,Corporate,West,Technology,Accessories,218.21,5,0.1,233.11
+89aeb616-59f8-4a69-8466-ed6b96bad500,12/28/2024,Same Day,Cameron Briggs,Consumer,Central,Furniture,Bookcases,820.99,10,0.1,252.78
+b86137c3-e5ff-47d4-94e1-53ca45568d6d,1/29/2025,Second Class,Melissa Ramirez,Corporate,South,Furniture,Chairs,124.41,10,0.1,137.49
+010ac3f8-3877-47e2-bc8a-803899605cd1,6/29/2025,Same Day,Daniel Ray,Home Office,East,Furniture,Bookcases,784.1,3,0,255.91
+253dc9ce-208d-449b-ab0e-fd0100dd28b3,8/15/2024,Second Class,Kathy Herring,Home Office,East,Technology,Copiers,518.92,1,0,157.98
+510d115a-74e5-4c68-aca5-f0cbab78a4ee,1/1/2025,Second Class,Crystal Banks,Home Office,Central,Furniture,Furnishings,596.14,10,0,2.62
+b51e3a7b-acdf-4038-867c-cafabbe74e1b,12/29/2023,Standard Class,John Gomez,Home Office,Central,Office Supplies,Binders,899.63,4,0.2,-45.74
+37c67f46-4860-45c2-b812-b02296b09e29,3/13/2024,First Class,Ana Bennett,Corporate,Central,Technology,Copiers,835.3,6,0,55.14
+a6d5eb2e-e891-480c-970a-06dcf444adae,10/17/2023,First Class,Brenda Berg,Home Office,East,Furniture,Bookcases,845.43,10,0.3,-47.03
+6c2c90a7-24e9-4316-b5f8-0092ea4f44cf,2/24/2024,Same Day,Kimberly Juarez,Corporate,East,Furniture,Furnishings,216.73,10,0.3,138.27
+43db0235-1184-48fb-bd33-5a642d79f3f6,7/12/2024,First Class,Jamie Williams,Consumer,West,Office Supplies,Binders,423.72,10,0.1,206.9
+bc509aeb-63d8-4381-9cd2-9168d5475c92,2/15/2025,First Class,Calvin Mckinney,Consumer,South,Office Supplies,Binders,435.11,5,0.1,244.79
+a7f3c30f-26e5-42da-91b9-2f8b8a849529,9/1/2023,Same Day,Jeremy Juarez,Home Office,West,Furniture,Bookcases,926.98,6,0.1,187.18
+77fd7fd1-35cb-40f2-aa75-e179fd14f9d4,1/10/2024,First Class,Brandon Nichols,Consumer,Central,Technology,Machines,484.84,3,0.1,24.33
+7770ca8d-ac69-4006-81b8-4ea71f217475,3/9/2025,Standard Class,Amanda Hall,Corporate,Central,Furniture,Chairs,746.26,3,0.1,151.73
+680fe5e2-60c3-4cdd-9937-f592185aeb98,9/28/2023,First Class,Kimberly Fox,Corporate,East,Technology,Copiers,768.93,8,0.1,227.33
+3103d904-1742-4bd0-bde5-b4a337ef373e,7/23/2025,Same Day,Kayla Munoz,Consumer,South,Furniture,Furnishings,889.47,6,0,175.16
+a397b217-8511-43e5-93aa-e4808cdc5389,11/29/2024,Second Class,James Davidson,Home Office,South,Office Supplies,Paper,511.92,10,0,139.1
+78a9a43b-ccea-421d-ac33-1b9243189f26,12/14/2024,Standard Class,Rachel Bell,Consumer,Central,Furniture,Tables,158.1,10,0.1,141.27
+34b65cee-c9d4-41bb-84d3-fec2faf3d90e,1/31/2025,Standard Class,Vanessa Alexander,Consumer,East,Technology,Phones,539.32,8,0.2,222.83
+d35f581e-3648-431f-ae9e-8d0384983111,8/10/2023,Standard Class,Jesse Davis,Consumer,Central,Furniture,Tables,682.83,5,0.3,79.89
+4a3eacf0-a622-453d-95ff-789446ac3201,6/4/2024,Standard Class,Nathan Beck,Home Office,East,Technology,Phones,391.21,4,0.2,31.41
+abbd2fe0-e095-4bfd-8c26-52d8b6eaf241,10/12/2023,Same Day,Samantha Wood,Consumer,Central,Furniture,Tables,681.56,6,0.3,-40.6
+3ae7ab54-169e-48ce-a771-3b3c9f118a42,6/3/2025,Same Day,Thomas Allen,Home Office,East,Office Supplies,Binders,291.24,4,0.2,207.77
+24dbac94-486c-44d6-bc23-bbfc0490642f,9/9/2024,Standard Class,Jacqueline Byrd,Consumer,West,Furniture,Furnishings,807.63,5,0.2,10.89
+51f83e44-524b-4a5b-8204-2c0b1da221b8,1/16/2025,Second Class,Heather Shepherd,Consumer,South,Technology,Accessories,810.7,6,0.3,44
+4b91cbe8-fea4-4a6a-b342-3b60310dfbf4,9/13/2024,Second Class,Marilyn Rojas,Corporate,Central,Technology,Phones,531.31,2,0.3,90.37
+70dd4704-2489-48cf-8915-23be650f1375,10/3/2023,Standard Class,Matthew Rose,Corporate,West,Technology,Copiers,319.24,7,0,112.26
+59949066-7d41-4588-9a34-7cdad4814f7f,12/3/2023,First Class,Sherri Jordan,Corporate,West,Furniture,Chairs,327.28,2,0.3,279.65
+f118ac10-1de4-4ad3-b62b-5eeabdb63f32,12/5/2023,First Class,Thomas Herrera,Home Office,East,Office Supplies,Labels,434.05,7,0.2,29.57
+09cef0ea-d6ca-4f41-adf1-fe3fefd9373e,3/24/2024,First Class,Laura Fleming,Consumer,West,Furniture,Tables,331.16,8,0.1,101.23
+19db1d7b-1938-4096-ad3d-ffdfa5bb2389,8/22/2024,Standard Class,Andrew Valencia,Consumer,East,Furniture,Tables,368.01,2,0.2,162.25
+16159755-96df-441f-8dd5-92a0aeff988b,7/31/2024,First Class,Nancy Scott,Home Office,South,Furniture,Chairs,546.84,8,0.2,67.3
+2997e899-6059-48a9-8b02-06728fff6a1a,2/5/2024,Second Class,Meghan Perkins,Consumer,South,Office Supplies,Binders,295.98,6,0.1,296.89
+28ec7c65-848d-47e3-8797-5813ba4e199c,8/24/2024,First Class,Lori Smith,Corporate,West,Technology,Copiers,86.33,2,0.3,277.06
+acc08d98-99df-42f5-b4fb-f35024bf2792,3/22/2025,Standard Class,Sharon Mata,Corporate,East,Technology,Copiers,376.1,6,0.1,235.47
+d23a817d-cf86-488e-8361-570dd925bbaa,11/6/2024,Standard Class,Andrea Ramirez,Home Office,South,Office Supplies,Labels,241.28,7,0.2,90.17
+93c3150d-77c3-404f-9f7a-46b8450000a1,4/1/2025,First Class,Jason Williams,Corporate,East,Office Supplies,Binders,462.37,2,0.1,-32.24
+faa83536-d3d7-49d5-a430-1b871322439a,7/20/2024,Second Class,Gary Walsh,Home Office,Central,Office Supplies,Labels,280.3,10,0,217.37
+fbdc2233-05ad-48a9-a7d3-7bcc63f6ed2d,3/22/2024,Standard Class,Christy Davis,Home Office,Central,Office Supplies,Storage,69.7,8,0.2,171.45
+df6316b9-3f73-4143-a4dc-ea5ab888cb65,9/14/2024,Second Class,Francisco Baxter,Home Office,South,Technology,Accessories,60.32,1,0.1,150.15
+940795d0-6bbb-461d-801f-8134c3e53827,9/11/2024,First Class,Betty Rivera,Corporate,East,Office Supplies,Binders,684.42,4,0.3,39.38
+fcfd3246-8884-481d-a7e1-572891c9992f,6/1/2024,Standard Class,Elizabeth Wallace,Home Office,South,Office Supplies,Labels,988.02,10,0,35.32
+cd037e58-3ca5-4162-8509-a7a7a2bc5350,12/19/2024,Second Class,Reginald Miller,Consumer,West,Office Supplies,Paper,150.27,10,0,156.49
+62e5b726-06b9-470b-b32f-3e8b251bf764,12/16/2024,Same Day,Mark Wise,Home Office,South,Office Supplies,Storage,425.7,10,0.2,196.15
+6c82a1f1-c59f-4dfc-9f3b-ca7782a91237,8/2/2024,Standard Class,Laura Holmes,Home Office,Central,Furniture,Tables,689.17,10,0,110.31
+444c3c06-01ed-42db-9663-8406290af021,10/27/2023,Same Day,Michelle Gonzalez,Corporate,Central,Office Supplies,Paper,751.05,6,0.2,287.02
+83f07d7c-43c5-42d3-b888-6792e1558ec6,6/13/2024,Same Day,Jonathan Sampson,Corporate,East,Office Supplies,Labels,920.35,5,0.2,190.8
+352f0341-03fa-4677-b1a8-e5c62c075d2c,4/24/2024,Standard Class,Michael Olsen,Home Office,East,Office Supplies,Storage,818.93,6,0,145.03
+4f651f21-6fa2-4e13-87fc-e776a85536f3,4/11/2024,First Class,Tami Rivera,Consumer,Central,Office Supplies,Binders,761.3,2,0,124.87
+f64d977c-20a4-4f0e-ae68-e406c784499d,12/14/2024,Standard Class,Hunter Le,Corporate,West,Furniture,Bookcases,947.71,7,0.3,267.68
+afed8aae-2c7b-4199-b100-065778edd1c6,5/16/2025,First Class,Samuel Ortiz,Home Office,Central,Technology,Copiers,151.4,2,0.1,84.75
+1679ddcc-fc88-47d2-9b06-7b1095862085,10/11/2024,Standard Class,Bonnie Smith,Home Office,West,Technology,Copiers,724.14,9,0.3,113.27
+b3670f54-dbd6-4b32-865f-d3cecdbe996e,5/31/2024,First Class,Cynthia Walsh,Home Office,West,Technology,Phones,575.14,5,0.2,288.15
+ace14685-0eaa-43e9-abfe-d00118bcaa21,5/19/2025,First Class,Christopher Ramirez,Corporate,Central,Technology,Copiers,215.32,5,0.3,-34.49
+ad82e067-ab35-4414-8ed2-b26b1fda2e53,4/23/2024,Standard Class,Charles Davis,Corporate,Central,Office Supplies,Labels,121.35,6,0,232.93
+d8cd5da3-73cc-4524-9675-f2fcc0ca3f4d,1/6/2024,Standard Class,Stephen Duncan,Home Office,Central,Office Supplies,Paper,709.87,8,0,105.92
+f0022e2e-2bd4-4ea0-8bbd-6b2f42f378f2,7/19/2024,Second Class,Brian Rodriguez,Consumer,East,Furniture,Bookcases,411.03,7,0,63.55
+8b763f63-4ffe-4196-b52d-6f27b98713be,11/2/2023,Same Day,Elizabeth Davis,Corporate,West,Office Supplies,Binders,711.76,8,0,193.44
+bd90a53d-49e7-4dcc-9dd3-d9c38b75471e,9/21/2023,First Class,Russell Sutton,Corporate,East,Office Supplies,Storage,180.32,1,0.2,98.09
+771a0a12-2a6c-46cb-aa63-0fd171cf539d,2/21/2024,First Class,Melissa Gonzales,Corporate,South,Office Supplies,Labels,605.16,5,0.2,31
+8f8b36e4-06fa-41b4-9229-4b0bd4ed425f,5/24/2024,Same Day,Bryan Collins,Home Office,East,Office Supplies,Paper,694.36,7,0.2,-35.08
+356ac190-61a5-406e-84be-5a7fa15d41c9,2/20/2024,Second Class,Crystal Brewer,Consumer,Central,Furniture,Chairs,192.21,4,0.3,139.24
+5e366dc5-d641-4a41-8f4b-9bf78132a1c9,12/27/2023,Same Day,Robert Chapman,Corporate,West,Technology,Accessories,86.45,5,0.2,169.19
+3bd4258c-9a3b-47be-b26b-f956f871af48,3/12/2024,First Class,Erik Fuller,Consumer,East,Furniture,Furnishings,178.97,10,0.2,263.09
+e16e3336-77b1-4e21-bccc-c53ac36a4162,3/5/2025,First Class,Dawn Nelson,Home Office,West,Furniture,Chairs,948.94,3,0,-1.16
+38e4c448-e108-45d9-afbe-d0dc29ef5907,7/4/2025,Same Day,Marvin Watson,Corporate,East,Office Supplies,Paper,400.78,6,0,33.04
+b3f4f5ac-f106-4bce-89d3-3c479f34cc10,3/14/2024,Standard Class,Alisha Garcia,Corporate,East,Furniture,Bookcases,986.99,6,0.2,-27.35
+e6b724ce-d18c-4149-847e-e300baade4d4,12/24/2023,Standard Class,James Graves,Consumer,West,Furniture,Bookcases,844.31,3,0.1,278.65
+086d996c-2205-4b91-8d3d-886754eefdba,8/20/2024,Standard Class,John Ashley,Home Office,East,Office Supplies,Binders,635.64,6,0.2,113.79
+3288a67e-030c-48e8-9e24-08fa70dc4769,10/18/2024,Same Day,John Anderson,Corporate,Central,Technology,Accessories,142.53,3,0.2,249.48
+b1886048-84dd-4869-b816-3f1a1677013b,1/7/2025,Same Day,Jennifer Ramirez,Consumer,Central,Furniture,Bookcases,806.77,5,0.2,236.77
+8b67e0d3-05d7-4967-ad96-35ef1426a5dc,8/9/2024,Second Class,Grace Melendez,Consumer,South,Technology,Accessories,992.98,7,0.1,217.88
+d4efad3e-4b8f-42b4-9ddd-6df0329b6386,3/20/2025,First Class,Patricia Barnes,Corporate,South,Technology,Accessories,970.47,10,0,244.38
+4896c62c-b397-4350-838a-325db4369152,9/23/2023,Second Class,Mrs. Jamie Gutierrez,Corporate,East,Technology,Copiers,877.46,10,0.1,91.39
+c2f27fc1-b210-4ccd-a51e-0bdec816c4aa,12/14/2024,Same Day,Diane Bonilla,Corporate,South,Technology,Machines,107.99,3,0.1,251.91
+6f5714d7-a0be-4a1c-802b-2f928dc57bd9,12/10/2024,Same Day,John Ross,Consumer,South,Technology,Phones,266.42,3,0.2,-43.78
+f7fc0bd9-eafe-4d1f-ae79-3d5fd31470c8,6/6/2024,Same Day,Valerie Ritter,Corporate,West,Technology,Copiers,346.66,1,0.3,193.49
+b8c6773e-9610-4047-b849-07a1d5810613,11/13/2024,Standard Class,Joshua Torres,Consumer,Central,Technology,Accessories,642.21,4,0,27.24
+a5743bd3-95f7-4d29-a9da-a8edd161387f,3/26/2025,Second Class,Andrew Gonzales,Corporate,West,Office Supplies,Storage,782.32,7,0.3,76.41
+ae84f778-10d9-438d-8f73-efb170dc9c84,1/28/2024,Second Class,Crystal Johnson MD,Consumer,South,Office Supplies,Storage,674.55,7,0.2,58.38
+7f42af90-e412-4b0b-9260-a30d2edc5fdd,6/16/2025,Same Day,Brett Hahn,Corporate,South,Furniture,Bookcases,724.02,10,0.1,228.24
+fd577cea-a623-4278-ba94-f14b08302ee6,12/22/2023,Second Class,Joseph Barr,Corporate,South,Technology,Accessories,85.87,7,0.1,134.33
+6e7703ae-acd8-4b9f-aff0-0a21add7ae79,12/22/2023,First Class,Jeremiah Rubio,Corporate,Central,Office Supplies,Storage,204.93,4,0.2,-4.37
+2868c76b-7a94-4483-a8ce-122009b12bc9,6/30/2025,Second Class,Mary Wells,Consumer,East,Technology,Accessories,170.17,5,0.2,49.25
+cc4589b5-bbd4-44ed-8867-4c9bbba6ad3c,3/29/2024,Standard Class,Andrew Wilkins,Consumer,South,Furniture,Bookcases,297.53,10,0.2,247.71
+115c3e92-7618-4f28-8296-7bdf54f22060,9/20/2023,First Class,Michelle Carter,Corporate,South,Office Supplies,Binders,627.04,6,0.1,-8.24
